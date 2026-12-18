@@ -1,5 +1,11 @@
 # JSK Foundation Web Project
 
+![Stack](https://img.shields.io/badge/Stack-PHP%20%2F%20Laravel-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Web%20project-0f3cb0?style=flat-square)
+
+[Walkthrough](#step-by-step-walkthrough) · [Project map](#project-map) · [Scope](#scope-and-limitations)
+
+---
+
 A Laravel 10 web project. The checked-in root route renders the welcome view.
 
 ## Repository map
@@ -82,3 +88,26 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+## Step-by-step walkthrough
+
+1. Install a PHP and Composer version that satisfies `composer.json`, plus the frontend tools declared in `package.json`.
+2. Clone the repository and create a local `.env` from `.env.example`. Review backend and database values before running commands.
+3. Install dependencies with `composer install` and install frontend dependencies as specified by `package.json`.
+4. Generate a local app key with `php artisan key:generate`; use `php artisan serve` to preview the root welcome route.
+5. Check `routes/web.php` and `resources/` before adding route or view changes. Run the repository's tests in a separate local test environment.
+
+## Project map
+
+| Path | Role |
+| --- | --- |
+| `routes/web.php` | Web route definitions |
+| `resources/` | Views and frontend assets |
+| `public/` | Web document root |
+| `tests/` | PHP tests |
+
+## Scope and limitations
+
+> [!NOTE]
+> Production deployment and the application's full business flow were not verified.
