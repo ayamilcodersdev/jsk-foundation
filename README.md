@@ -1,3 +1,18 @@
+# JSK Foundation Web Project
+
+A Laravel 10 web project. The checked-in root route renders the welcome view.
+
+## Repository map
+
+- `routes/web.php`: browser-facing routes.
+- `resources/`: view templates and frontend source.
+- `public/`: public web root.
+- `tests/`: PHP tests.
+
+The Composer manifest requires PHP 8.1 or newer. Use a separate local environment for development and tests.
+
+## Upstream Laravel documentation
+
 <p align="center"><a href="https://ayamilcoders.com" target="_blank"><img src="https://itinstitute.ayamilcoders.com/assets/img/logo/logo-text-2.png" width="400" alt="Ayamil Logo"></a></p>
 
 
